@@ -1,0 +1,81 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-24 14:32:37,105 [    INFO] Validating 49 files
+2026-12-24 14:32:46,498 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:32:46,616 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:32:46,644 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:32:46,650 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:32:46,675 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:32:46,780 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:32:46,823 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:32:46,851 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:32:57,073 [    INFO] [1/49] sub-P2-20240925-B3/sub-P2-20240925-B3_obj-1rvleyp_image.nwb: 1 issue
+2026-12-24 14:32:57,264 [    INFO] [2/49] sub-P1-20240926-A3/sub-P1-20240926-A3_obj-jj3af8_image.nwb: 1 issue
+2026-12-24 14:32:57,511 [    INFO] [3/49] sub-P3-20240828-A1/sub-P3-20240828-A1_obj-cm82bs_image.nwb: 1 issue
+2026-12-24 14:32:58,560 [    INFO] [4/49] sub-P2-20240925-B3/sub-P2-20240925-B3_obj-uldcxk_image.nwb: 1 issue
+2026-12-24 14:32:59,091 [    INFO] [5/49] sub-P1-20240926-A3/sub-P1-20240926-A3_obj-tpmx0u_image.nwb: 1 issue
+2026-12-24 14:32:59,483 [    INFO] [6/49] sub-P1-20240926-A3/sub-P1-20240926-A3_obj-n42om3_image.nwb: 1 issue
+2026-12-24 14:32:59,554 [    INFO] [7/49] sub-P2-20240925-B3/sub-P2-20240925-B3_image.nwb: 1 issue
+2026-12-24 14:33:00,519 [    INFO] [8/49] sub-P2-20240925-B3/sub-P2-20240925-B3_obj-w6fqmq_image.nwb: 1 issue
+2026-12-24 14:33:09,109 [    INFO] [9/49] sub-P3-20240828-A1/sub-P3-20240828-A1_obj-1aziyea_image.nwb: 1 issue
+2026-12-24 14:33:10,806 [    INFO] [10/49] sub-P2-20240925-B1/sub-P2-20240925-B1_obj-y37ozl_image.nwb: 1 issue
+2026-12-24 14:33:11,905 [    INFO] [11/49] sub-P1-20240926-B3/sub-P1-20240926-B3_obj-wscw1r_image.nwb: 1 issue
+2026-12-24 14:33:12,157 [    INFO] [12/49] sub-P1-20240926-B3/sub-P1-20240926-B3_obj-13q0q4_image.nwb: 1 issue
+2026-12-24 14:33:12,251 [    INFO] [13/49] sub-P2-20240925-B1/sub-P2-20240925-B1_obj-keog5y_image.nwb: 1 issue
+2026-12-24 14:33:13,060 [    INFO] [14/49] sub-P2-20240925-B2/sub-P2-20240925-B2_obj-enk3ci_image.nwb: 1 issue
+2026-12-24 14:33:14,190 [    INFO] [15/49] sub-P1-20240926-B3/sub-P1-20240926-B3_obj-1wuas7f_image.nwb: 1 issue
+2026-12-24 14:33:14,455 [    INFO] [16/49] sub-P2-20240925-B1/sub-P2-20240925-B1_obj-15a7i40_image.nwb: 1 issue
+2026-12-24 14:33:22,699 [    INFO] [17/49] sub-P2-20240925-B2/sub-P2-20240925-B2_obj-10yxsrq_image.nwb: 1 issue
+2026-12-24 14:33:24,120 [    INFO] [18/49] sub-P1-20240926-A2/sub-P1-20240926-A2_obj-135bbpy_image.nwb: 1 issue
+2026-12-24 14:33:25,987 [    INFO] [19/49] sub-P2-20240925-B2/sub-P2-20240925-B2_obj-111n01m_image.nwb: 1 issue
+2026-12-24 14:33:26,561 [    INFO] [20/49] sub-P3-20240828-B3/sub-P3-20240828-B3_obj-h1fo6x_image.nwb: 1 issue
+2026-12-24 14:33:27,892 [    INFO] [21/49] sub-P1-20240926-A1/sub-P1-20240926-A1_obj-2rianz_image.nwb: 1 issue
+2026-12-24 14:33:28,098 [    INFO] [22/49] sub-P1-20240926-A2/sub-P1-20240926-A2_obj-kynle7_image.nwb: 1 issue
+2026-12-24 14:33:28,332 [    INFO] [23/49] sub-P3-20240828-B3/sub-P3-20240828-B3_obj-1hmbf0n_image.nwb: 1 issue
+2026-12-24 14:33:29,800 [    INFO] [24/49] sub-P1-20240926-A2/sub-P1-20240926-A2_obj-16zun8t_image.nwb: 1 issue
+2026-12-24 14:33:37,081 [    INFO] [25/49] sub-P1-20240926-A1/sub-P1-20240926-A1_obj-7pbg5b_image.nwb: 1 issue
+2026-12-24 14:33:37,332 [    INFO] [26/49] sub-P1-20240926-A1/sub-P1-20240926-A1_obj-1pawyax_image.nwb: 1 issue
+2026-12-24 14:33:39,180 [    INFO] [27/49] sub-P3-20240828-B1/sub-P3-20240828-B1_obj-174dfqh_image.nwb: 1 issue
+2026-12-24 14:33:39,465 [    INFO] [28/49] sub-P3-20240828-B1/sub-P3-20240828-B1_obj-vsymlu_image.nwb: 1 issue
+2026-12-24 14:33:40,377 [    INFO] [29/49] sub-P2-20240925-A1/sub-P2-20240925-A1_obj-xk9l6k_image.nwb: 1 issue
+2026-12-24 14:33:42,712 [    INFO] [30/49] sub-P2-20240925-A3/sub-P2-20240925-A3_obj-1xqruh4_image.nwb: 1 issue
+2026-12-24 14:33:42,995 [    INFO] [31/49] sub-P2-20240925-A1/sub-P2-20240925-A1_obj-6djilr_image.nwb: 1 issue
+2026-12-24 14:33:44,274 [    INFO] [32/49] sub-P2-20240925-A1/sub-P2-20240925-A1_obj-6m4wpz_image.nwb: 1 issue
+2026-12-24 14:33:50,334 [    INFO] [33/49] sub-P2-20240925-A3/sub-P2-20240925-A3_obj-66xn7s_image.nwb: 1 issue
+2026-12-24 14:33:51,598 [    INFO] [34/49] sub-P3-20240828-A3/sub-P3-20240828-A3_obj-kp4b7w_image.nwb: 1 issue
+2026-12-24 14:33:52,180 [    INFO] [35/49] sub-P2-20240925-A3/sub-P2-20240925-A3_obj-n0fvi1_image.nwb: 1 issue
+2026-12-24 14:33:52,315 [    INFO] [36/49] sub-P3-20240828-A3/sub-P3-20240828-A3_obj-vleybj_image.nwb: 1 issue
+2026-12-24 14:33:52,741 [    INFO] [37/49] sub-P2-20240925-A2/sub-P2-20240925-A2_obj-y3l4qc_image.nwb: 1 issue
+2026-12-24 14:33:55,833 [    INFO] [38/49] sub-P2-20240925-A2/sub-P2-20240925-A2_obj-hrgmlz_image.nwb: 1 issue
+2026-12-24 14:33:57,837 [    INFO] [39/49] sub-P2-20240925-A2/sub-P2-20240925-A2_obj-1uqb09t_image.nwb: 1 issue
+2026-12-24 14:33:58,296 [    INFO] [40/49] sub-P3-20240828-A2/sub-P3-20240828-A2_obj-7849lx_image.nwb: 1 issue
+2026-12-24 14:34:03,433 [    INFO] [41/49] sub-P3-20240828-A2/sub-P3-20240828-A2_obj-vv2oio_image.nwb: 1 issue
+2026-12-24 14:34:04,157 [    INFO] [42/49] sub-P1-20240926-B1/sub-P1-20240926-B1_obj-1g3ijoq_image.nwb: 1 issue
+2026-12-24 14:34:05,241 [    INFO] [43/49] sub-P1-20240926-B2/sub-P1-20240926-B2_obj-15yre7g_image.nwb: 1 issue
+2026-12-24 14:34:05,698 [    INFO] [44/49] sub-P1-20240926-B1/sub-P1-20240926-B1_obj-1onzhul_image.nwb: 1 issue
+2026-12-24 14:34:06,925 [    INFO] [45/49] sub-P1-20240926-B1/sub-P1-20240926-B1_obj-9twuao_image.nwb: 1 issue
+2026-12-24 14:34:08,120 [    INFO] [46/49] sub-P1-20240926-B2/sub-P1-20240926-B2_obj-fw2wyw_image.nwb: 1 issue
+2026-12-24 14:34:10,445 [    INFO] [47/49] sub-P3-20240828-B2/sub-P3-20240828-B2_obj-ndsz2d_image.nwb: 1 issue
+2026-12-24 14:34:13,523 [    INFO] [48/49] sub-P1-20240926-B2/sub-P1-20240926-B2_obj-7pdsiu_image.nwb: 1 issue
+2026-12-24 14:34:15,930 [    INFO] [49/49] sub-P3-20240828-B2/sub-P3-20240828-B2_obj-pnn6og_image.nwb: 1 issue
+2026-12-24 14:34:17,057 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 98
+By severity:
+  WARNING: 49
+  INFO: 49
+By validator:
+  dandi: 49
+  nwbinspector: 49
+By standard:
+  DANDI-LAYOUT: 49
+  N/A: 49
+2026-12-24 14:34:17,058 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.32.35Z-3777.log
+2026-12-24 14:34:17,649 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.34.17Z-16168.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
